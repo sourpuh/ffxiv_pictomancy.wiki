@@ -19,3 +19,5 @@ To fix this crash, follow these steps:
 <img height=500 src="https://github.com/sourpuh/ffxiv_pictomancy/wiki/images/wine_config_native.png">
 
 8. Click `Apply` and run the game.
+
+Thanks to krptg for discovering the fix and documenting the steps.
